@@ -1,3 +1,13 @@
+# Prerequisites:
+
+TorSpider is written in `Python 3`, and requires libraries that are available using the `pip` tool.
+
+TorSpider requires [Tor](https://www.torproject.org/) to be installed and running with the SOCKS proxy port set to 9095.
+
+TorSpider requires the [TorSpider-Backend](https://github.com/TorSpider/TorSpider-Backend) to be running.
+
+In order to view and interact with the data from TorSpider, you'll need the [TorSpider-Frontend](https://github.com/TorSpider/TorSpider-Frontend) to be installed and functional.
+
 # Installation
 Clone the TorSpider repository.
 Enter the TorSpider directory.
